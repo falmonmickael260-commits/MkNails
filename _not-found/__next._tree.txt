@@ -1,0 +1,4 @@
+:HL["/MkNails/_next/static/css/af95591dc018ac3a.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"3kkLLK8mqdaaSyp6h6ff-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
