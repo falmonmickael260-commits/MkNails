@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*
+.mk*
+generated_images
+Acces-demo.txt
+.pages-*
+*.tsbuildinfo
